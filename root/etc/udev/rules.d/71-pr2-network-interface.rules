@@ -56,3 +56,12 @@ SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="d0:50:99:??:??:?
 
 # PCI device 0x8086:0x08b1 (iwlwifi)
 SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="7c:5c:f8:??:??:?[02468ace]", ATTR{dev_id}=="0x0", ATTR{type}=="1", KERNEL=="wlan*", NAME="wlan0"
+
+# New Mainboards at IAI Bremen
+# PCI device 0x8086:0x1533 (igb)
+SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="a8:a1:59:c7:05:df", ATTR{dev_id}=="0x0", ATTR{type}=="1", KERNEL=="eth*", NAME="eth0"
+
+# amaldo 201600616  Here the second network card of pr2a gets used for ecat0
+# PCI device 0x8086:0x153a (e1000e)
+SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="a8:a1:59:c7:05:e0", ATTR{dev_id}=="0x0", ATTR{type}=="1", KERNEL=="eth*", NAME="ecat0"
+

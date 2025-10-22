@@ -5,14 +5,14 @@
 10.68.0.199 lan-dhcp-end
 
 # The first computer 
-10.68.0.1 c1 c1-lan0
+10.68.0.1 c1 c1-lan0 pr2a
 10.69.0.11 c1-lan1
 10.68.0.21 c1-lan2
 10.68.0.31 c1-lan3
 10.68.0.91 c1-esms
 
 # The second computer
-10.68.0.2 c2 c2-lan0
+10.68.0.2 c2 c2-lan0 pr2b
 10.69.0.12 c2-lan1
 10.68.0.92 c2-esms
 
